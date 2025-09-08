@@ -1,0 +1,525 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+img{
+    width: 200px;
+}
+:root{
+    --primary: #007bff;
+    --secondary: #00c000;
+    --third: #ff0000;
+    --accent-color: #e5f1ff;
+    --dark: #000000;
+    --powder-dark: #bfbfbf;
+    --light: #ffffff;
+    --border: 1px solid #000000;
+    --box-shadow: 0 0 4px #000000;
+    --transform: translateY(-15px);
+    --transition: all 0.5s ease-in-out;
+    --transform: scale(1.10px);
+}
+.container{
+    width: 100%;
+    max-width: 1400px;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem 0 0;
+    background: var(--light);
+}
+.logo img{
+    width: 160px;
+}
+.logo img{
+    background: var(--primary);
+    padding: .8rem 1.2rem;
+    border-top-right-radius: 20px;
+}
+header nav ul{
+    display: flex;
+}
+nav ul li a{
+    padding: .8rem 1.2rem;
+    color: var(--dark);
+} 
+nav ul li a:hover{
+    color: var(--primary);
+}
+header .btn{
+    background: var(--primary);
+    color: var(--light);
+    padding: .8rem 1.2rem;
+    border-radius: 10px;
+}
+header .btn:hover{
+    border: var(--border);
+    background: var(--light);
+    color: var(--primary);
+}
+header .icon{
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    background: transparent;
+    color: rgb(0, 0, 0);
+    border-radius: 50%;
+    border: 1px solid var(--powder-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-bar{
+    width: 250px;
+    position: relative;
+}
+.search-bar input{
+    width: 100%;
+    padding: 10px 45px 10px 15px;
+    border: var(--border);
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+.search-bar button{
+    position: absolute;
+    right: 5px;
+    top: 10%;
+    transform: var(--transform);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.search-bar button:hover{
+    background: var(--powder-dark);
+}
+
+.section-1{
+    width: 100%;
+    height: 80vh;
+    background: var(--light);
+    overflow: hidden;
+}
+.left-side{
+    position: relative;
+    top: 150px;
+    left: 45px;
+}
+.left-side .line{
+    width: 80px;
+    height: 2px;
+    background: var(--third);
+}
+.left-side .point{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--third);
+    position: relative;
+    top: -5px;
+    left: 80px;
+}
+.Line-text{
+    font-size: 15px;
+    position: relative;
+    left: 95px;
+    top: -18px;
+}
+.left-side h1{
+    font-size: 50px;
+    color: var(--primary);
+    position: relative;
+    top: -15px;
+}
+.left-side h3{
+    font-size: 50px;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: 500;
+    position: relative;
+    top: -15px;
+}
+.inline-text{
+    width: 45%;
+    display: flex;
+}
+.inline-text p{
+    padding: 0 1.2rem;
+    position: relative;
+    top: -20px;
+    margin-bottom: 70px;
+}
+.left-side .btn{
+    background: var(--primary);
+    color: var(--light);
+    display: inline;
+    padding: .8rem 1.4rem;
+    border-radius: 8px;
+    margin: 0 1rem 0 0;
+}
+.left-side .btn:hover{
+    background: none;
+    border: var(--border);
+    color: var(--primary);
+    font-weight: 600;
+}
+.left-side .b-bl{
+    background-color: var(--dark);
+}
+.left-side .b-bl:hover{
+    color: var(--dark);
+}
+
+.right-side{
+    position: relative;
+    top: -220px;
+    left: 450px;
+}
+.right-side img{
+    width: 900px;
+    position: relative;
+    top: 110px;
+    left: -100px;
+}
+.right-side .box{
+    width: 210px;
+    height: 60px;
+    background: var(--primary);
+    border-radius: 50px;
+    position: relative;
+    top: -390px;
+    left: -20px;
+    color: var(--light);
+}
+.right-side .box h3{
+    font-size: 28px;
+    position: relative;
+    left: 65px;
+    top: -35px;
+}
+.right-side .box p{
+    font-size: 15px;
+    position: relative;
+    left: 65px;
+    top: -38px;
+}
+.right-side .box .icon{
+    width: 40px;
+    height: 40px;
+    background: white;
+    font-size: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+.right-side .box-1{
+    width: 245px;
+    margin: 1rem;
+    position: relative;
+    left: 30px;
+}
+
+.section-2{
+    width: 100%;
+    height: 18vh;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4rem;
+    border-bottom: var(--border);
+}
+.section-2 .icon{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    background: transparent;
+    border: var(--border);
+    position: relative;
+    left: -45px;
+    top: 26px;
+}
+.section-2 .icon:hover{
+    transform: scale(1.15);
+    transition: all 0.5s;
+    border: 2px solid var(--primary);
+}
+.section-2 p{
+    font-size: 15px;
+    color: var(--dark);
+}
+.section-2 p:hover{
+    color: var(--primary);
+}
+
+.section-3{
+    width: 100%;
+    height: 72vh;
+    margin-bottom: 40px;
+}
+.section-3 .left-side{
+    width: 50%;
+}
+.section-3 .left-side .past{
+    width: 430px;
+    position: relative;
+    top: -90px;
+    left: -50px;
+}
+.section-3 .left-side .Second{
+    width: 250px;
+    border: 3px solid var(--light);
+    border-radius: 6px;
+    position: relative;
+    top: -230px;
+    left: 250px;
+}
+.section-3 .left-side .third{
+    width: 100px;
+    position: relative;
+    top: -370px;
+    left: 80px;
+}
+.right-side{
+    width: 50%;
+    position: relative;
+    left: 580px;
+    top: -425px;
+}
+.right-side .main-title{
+    font-size: 15px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+.right-side h2{
+    font-size: 42px;
+    font-family: 'Lucida Sans', Verdana, sans-serif;
+    margin-bottom: 15px;
+}
+.right-side p{
+    font-size: 15px;
+    width: 95%;
+    margin-bottom: 15px;
+}
+.right-side .btn{
+    background: var(--primary);
+    display: inline;
+    padding: .9rem 1.2rem;
+    border-radius: 10px;
+    color: var(--light);
+    position: relative;
+    top: 25px;
+}
+.right-side .btn:hover{
+    background: none;
+    border: var(--border);
+    color: var(--primary);
+}
+
+.section-4{
+    width: 100%;
+    height: 130vh;
+    background: var(--accent-color);
+    overflow: hidden;
+}
+.section-4 .titles{
+    font-size: 15px;
+    text-align: center;
+    color: var(--primary);
+    position: relative;
+    top: 80px;
+    margin-bottom: 100px;
+}
+.section-4 h2{
+    font-size: 32px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+.section-4 .grid-card{
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(4, 280px);
+    gap: 5px;
+}
+.section-4 .card{
+    background: white;
+    border-radius: 15px;
+    height: 90px;
+    position: relative;
+    left: 70px;
+    top: 20px;
+    margin-bottom: 60px;
+}
+.section-4 .card .shape{
+    width: 45px;
+    height: 45px;
+    border: var(--border);
+    background: var(--accent-color);
+    border-radius: 5px;
+    position: relative;
+    top: 20px;
+    left: 15px;
+}
+.section-4 .card .shape img{
+    width: 30px;
+    position: relative;
+    top: 9px;
+    left: 8px;
+}
+.section-4 .card h3{
+    font-size: 22px;
+    position: relative;
+    left: 70px;
+    top: -28px;
+    color: var(--primary);
+}
+.section-4 .card p{
+    font-size: 15px;
+    position: relative;
+    top: -25px;
+    left: 70px;
+}
+.section-4 .grid-box{
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(4, 280px);
+    gap: 5px;   
+    position: relative;
+    left: 70px;
+    top: 20px;
+    margin-bottom: 50px;
+}
+.section-4 .cards{
+    background: var(--light);
+    border-radius: 10px;
+}
+.section-4 .cards img{
+    width: 100%;
+    height: 180px;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+.section-4 .cards .hori-shape{
+    width: 135px;
+    height: 30px;
+    background: var(--third);
+    border-radius: 15px;
+    color: var(--light);
+    display: flex;
+    position: relative;
+    top: -170px;
+    left: 20px;
+}
+.section-4 .cards .hori-shape .icon{
+    font-size: 20px;
+    font-weight: 600;
+    position: relative;
+    top: 5px;
+    left: 10px;
+}
+.section-4 .cards .hori-shape p{
+    font-size: 15px;
+    position: relative;
+    top: 7px;
+    left: 15px;
+}
+.section-4 .cards .reating{
+    font-size: 15px;
+    color: var(--primary);
+    position: relative;
+    left: 10px;
+    top: -25px;
+}
+.section-4 .cards  h3{
+    width: 90%;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    left: 10px;
+}
+.section-4 .cards .icon1{
+    font-size: 13px;
+    position: relative;
+    left: 10px;
+    top: 5px;
+}
+.section-4 .cards .icon2{
+    font-size: 13px;
+    position: relative;
+    top: -10px;
+    left:155px;
+}
+.section-4 .cards .icon-3{
+    font-size: 13px;
+    position: relative;
+    left: 84px;
+    top: -5px;
+}
+.section-4 .cards .round{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--dark);
+    overflow: hidden;
+    position: relative;
+    left: 15px;
+    top: 20px;
+}
+.section-4 .cards .round img{
+    height: 50px;
+}
+.section-4 .cards .line{
+    width: 240px;
+    height: 1px;
+    border-radius: 30px;
+    background: var(--dark);
+    position: relative;
+    top: 8px;
+    left: 20px;
+    filter: blur(0.6px);
+}
+.section-4 .cards .name{
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+    left: 75px;
+    top: -10px;
+}
+.section-4 .cards .price{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--third);
+    position: relative;
+    top: -28px;
+    left: 230px;
+}
+.section-4 .btn{
+    display: inline;
+    background: var(--primary);
+    color: var(--light);
+    padding: .8rem 1.2rem;
+    border-radius: 10px;
+    position: relative;
+    top: 40px;
+    left: 535px;
+}
+.section-4 .btn:hover{
+    background: none;
+    border: var(--border);
+    color: var(--primary);
+}
